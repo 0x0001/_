@@ -94,9 +94,12 @@ DOMAIN,steamstore-a.akamaihd.net
 DOMAIN,steamusercontent-a.akamaihd.net
 DOMAIN,steamuserimages-a.akamaihd.net
 DOMAIN,sydney.bing.com
+DOMAIN,tailscale.com
 DOMAIN,trae-api-sg.mchost.guru
+DOMAIN,ts.net
 DOMAIN,voice.telephony.goog
 DOMAIN,www.bing.com
+DOMAIN,www.tailscale.com
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,abema
